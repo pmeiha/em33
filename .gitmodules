@@ -1,0 +1,6 @@
+[submodule "em33-1"]
+	path = em33-1
+	url = https://github.com/pmeiha/em33-lok.git
+[submodule "em33-2"]
+	path = em33-2
+	url = https://github.com/pmeiha/em33-w1.git
